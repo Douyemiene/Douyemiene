@@ -1,6 +1,6 @@
 # Hi, I'm Victor 👋
 
-MS student in Engineering AI at **Carnegie Mellon University**, 
+MS Graduate in Engineering AI at **Carnegie Mellon University**, 
 ## 🛠️ Stack
 
 **AI/ML:** PyTorch · PyTorch3D · TensorFlow · scikit-learn · NumPy  
